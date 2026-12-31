@@ -2,6 +2,14 @@
 
 🎮 **RetroPlay Studio** es un prototipo web adaptable a móviles y PC para organizar una biblioteca retro y personalizar controles táctiles.
 
+## Versión 2 — v0.2
+
+- Filtro de biblioteca por consola detectada.
+- Iconos para identificar visualmente cada sistema.
+- Diseños táctiles automáticos según la consola seleccionada (NES, GB/GBC, GBA, SNES, N64, DS, PSP, Mega Drive y otros).
+- Perfiles independientes por juego y perfil global.
+- Formatos ambiguos como ZIP, ISO y BIN se marcan para verificación en lugar de asumir una consola.
+
 ## Primera versión — v0.1
 
 - Importación local de archivos y detección básica por extensión.
